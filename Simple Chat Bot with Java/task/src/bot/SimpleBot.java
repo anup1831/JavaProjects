@@ -11,7 +11,7 @@ public class SimpleBot {
         guessAge();
         count();
         test();
-        end();
+        end(); // End of the simplest  chatbot ever
     }
 
     static void greet(String assistantName, String birthYear) {
