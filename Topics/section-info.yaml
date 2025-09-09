@@ -1,0 +1,12 @@
+content:
+  - Arithmetic operations
+  - Integer types and operations
+  - Increment and decrement
+  - Characters
+  - String
+  - Floating-point types and operations
+  - Boolean type and operations. True and false
+  - Comparing values. Relational operators
+  - Conditional statement
+  - One-line condition with ternary operator
+  - For loop
